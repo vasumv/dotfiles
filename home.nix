@@ -61,6 +61,12 @@
 
     # Additional tools referenced in configs
     slack
+
+    # Development
+    dotnet-sdk  # .NET SDK (nixpkgs default, currently 8.x LTS)
+
+    # Location
+    automatic-timezoned  # Sets system timezone from geoclue location
   ];
 
   home.file = {
